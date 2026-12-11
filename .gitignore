@@ -1,0 +1,5 @@
+.DS_Store
+.temp/
+.omc/
+.env
+*.local.json
