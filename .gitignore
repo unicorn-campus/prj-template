@@ -3,3 +3,7 @@
 .omc/
 .env
 *.local.json
+
+.venv/
+__pycache__/
+.pytest_cache/
