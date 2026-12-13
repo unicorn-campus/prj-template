@@ -141,9 +141,7 @@
 
 ## 이미지 생성 지침
 - 이미지(일러스트, 아바타, 아이콘, 사진풍 그림 등)를 새로 만들거나 고칠 때는 아래 CLI를 기본으로 씀  
-  `python3 scripts/codex-image/codex_image.py`
-- 이 CLI는 ChatGPT 구독으로 로그인한 Codex의 기본 이미지 도구를 씀. OpenAI API 키, Gemini 키, 유료 API 경로는 쓰지 않음  
-  (NPD의 `generate_image.py` 같은 API 키 기반 도구보다 이 CLI를 먼저 씀)
+  `python3 scripts/codex_image.py`
 - 기본 사용법  
   - 상태 확인: `... codex_image.py --check`  
   - 생성: `... codex_image.py "그림 설명" -o {저장 폴더} -n {파일 이름} [--count 1 ~ 4] [--aspect square|landscape|portrait]`  
