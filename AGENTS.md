@@ -141,7 +141,7 @@
 
 ## 이미지 생성 지침
 - 이미지(일러스트, 아바타, 아이콘, 사진풍 그림 등)를 새로 만들거나 고칠 때는 아래 CLI를 기본으로 씀  
-  `python3 scripts/codex_image.py`
+  `python scripts/codex_image.py`
 - 기본 사용법  
   - 상태 확인: `... codex_image.py --check`  
   - 생성: `... codex_image.py "그림 설명" -o {저장 폴더} -n {파일 이름} [--count 1 ~ 4] [--aspect square|landscape|portrait]`  
